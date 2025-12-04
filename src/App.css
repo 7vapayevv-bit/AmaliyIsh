@@ -36,3 +36,11 @@
     transform: rotate(360deg);
   }
 }
+
+
+body {
+  background-color: black;
+  text-align: center;
+  color: white;
+  font-family: sans-serif;
+}

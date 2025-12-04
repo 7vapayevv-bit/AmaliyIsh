@@ -1,23 +1,33 @@
-import logo from './logo.svg';
-import './App.css';
+
+import "./App.css"
+import React from "./React.jsx"
+import Header from "./Header.jsx"
+import Footer from "./Footer.jsx"
+import Salom from "./Salom.jsx"
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h2>1-topshiriq</h2>
+      <React />
+      <hr></hr>
+      <h2>2-topshiriq</h2>
+      <Header />
+      <Footer />
+      <hr></hr>
+      <h2>3-topshiriq</h2>
+      <Salom name="Dilshod" />
+      <Salom name="Alisher" />
+      <Salom name="Bobur" />
+      <hr></hr>
+      <h2>4-topshiriq</h2>
+      <h1>Ishlay olmadim!</h1>
+      <hr></hr>
+      <h2>5-topshiriq</h2>
+      <h1>Ishlay olmadim!</h1>
+      <hr></hr>
+      <h2>6-topshiriq</h2>
+      <h1>Ishlay olmadim!</h1>-
     </div>
   );
 }
